@@ -1,0 +1,37 @@
+// Animação de entrada
+
+window.addEventListener("load", () => {
+
+    document.querySelector(".container").style.opacity = "0";
+
+    document.querySelector(".container").style.transform = "translateY(40px)";
+
+    setTimeout(() => {
+
+        document.querySelector(".container").style.transition = "all .8s ease";
+
+        document.querySelector(".container").style.opacity = "1";
+
+        document.querySelector(".container").style.transform = "translateY(0)";
+
+    },100);
+
+});
+
+// Pequena vibração ao clicar nos botões
+
+document.querySelectorAll(".button").forEach(botao=>{
+
+    botao.addEventListener("click",()=>{
+
+        botao.style.transform="scale(.96)";
+
+        setTimeout(()=>{
+
+            botao.style.transform="scale(1)";
+
+        },150);
+
+    });
+
+});
